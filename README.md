@@ -11,7 +11,7 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
-<p align="center">
+<p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
@@ -24,7 +24,7 @@
 </p>
 
 ### MLOps & Deployment:
-<p align="center">
+<p>
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/FastAPI.svg" alt="Icon description" width="40" height="40">
@@ -33,7 +33,7 @@
 </p>
 
 ### Other Technologies :
-<p align="center">
+<p>
     <img src="./Icons/Linux.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ffmpeg.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Robot Operating System (ROS).svg" alt="Icon description" width="40" height="40">
@@ -41,6 +41,6 @@
 
 
 ## Connect With Me
-<a href="amr9871.00@gmail.com">
-  <img src="./Icons/gmail.svg" alt="Gmail" width="32" height="32" />
+<a href="mailto:amr9871.00@gmail.com">
+  <img src="./Icons/gmail.svg" alt="Gmail" width="40" height="40" />
 </a>
