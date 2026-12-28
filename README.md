@@ -1,6 +1,6 @@
 # About Me :
 
-'- Artificial Intelligence and Machine Learning Graduate
+' - Artificial Intelligence and Machine Learning Graduate
 
 # Tech Stack:
 
