@@ -2,7 +2,7 @@
 
 ### Programming Languages:
 <p align="center">
-    <img src="./Icons/python-logo.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/python-logo.svg" alt="Icon description" width="30" height="40">
 </p>
 
 ### Machine Learning:
