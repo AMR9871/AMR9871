@@ -12,7 +12,5 @@
 
 ### Machine Learning:
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sklearn,opencv,tensorflow,pytorch" />
-  </a>
+    <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
 </p>
