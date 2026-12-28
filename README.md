@@ -20,6 +20,7 @@
     <img src="./Icons/OpenCV.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/TensorFlow.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/hf-logo.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/LangChain.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### MLOps & Deployment:
@@ -35,4 +36,5 @@
 <p align="center">
     <img src="./Icons/Linux.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ffmpeg.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/Robot Operating System (ROS).svg" alt="Icon description" width="40" height="40">
 </p>
