@@ -1,4 +1,4 @@
-## Hi there 👋
+## Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
