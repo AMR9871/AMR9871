@@ -23,6 +23,7 @@
 ### Artificial Intelligence & Machine Learning:
 <p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/scipy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Matplotlib.svg" alt="Icon description" width="40" height="40">
