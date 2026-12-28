@@ -1,3 +1,6 @@
+<h1 align="center">Amish M Rao</h1>
+<h3 align="center">AI & ML Engineer | Cybersecurity Enthusiast | Robotics Enthusiast </h3>
+
 # About Me :
 
 - Artificial Intelligence and Machine Learning Graduate
