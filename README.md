@@ -10,7 +10,7 @@
     <img src="./Icons/JavaScript.svg" alt="Icon description" width="40" height="40">
 </p>
 
-### Machine Learning:
+### Artificial Intelligence & Machine Learning:
 <p align="center">
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
