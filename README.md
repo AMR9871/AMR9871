@@ -7,7 +7,7 @@
   </a>
 </p>
 
-### MLOPS:
+### Basic ML :
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=sklearn,opencv" />
