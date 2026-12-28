@@ -2,9 +2,7 @@
 
 ### Programming Languages:
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,c" />
-  </a>
+    <img src="python-logo.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Machine Learning:
