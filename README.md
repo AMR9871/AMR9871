@@ -1,3 +1,7 @@
+# About Me :
+
+'- Artificial Intelligence and Machine Learning Graduate
+
 # Tech Stack:
 
 ### Programming Languages:
