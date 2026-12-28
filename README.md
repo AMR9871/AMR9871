@@ -40,7 +40,7 @@
     <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/FastAPI.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Streamlit.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/Flask.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/flask.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Other Technologies :
