@@ -33,4 +33,5 @@
 ### Other Technologies :
 <p align="center">
     <img src="./Icons/Linux.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/ffmpeg.svg" alt="Icon description" width="40" height="40">
 </p>
