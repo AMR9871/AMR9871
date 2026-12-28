@@ -1,6 +1,9 @@
 # About Me :
 
 - Artificial Intelligence and Machine Learning Graduate
+- Experienced in developing end-to-end ML pipelines
+- Proficient with open-source ML stacks alongside hands-on experimentation with closed-source models.
+- Gained practical experience across varied problem domains through active participation in competitions.
 
 # Tech Stack:
 
