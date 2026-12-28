@@ -10,6 +10,6 @@
 ### Basic ML :
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=sklearn,opencv" />
+    <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn," />
   </a>
 </p>
