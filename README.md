@@ -31,6 +31,7 @@
     <img src="./Icons/TensorFlow.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/hf-logo.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/LangChain.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### MLOps & Deployment:
