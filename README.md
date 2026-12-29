@@ -36,7 +36,7 @@
     <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
 </p>
-### MLOps:
+- MLOps:
 <p>
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
 </p>
