@@ -19,11 +19,11 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
-- **Traditional Machine Learning**
+- **Traditional Machine Learning**<br>
 <p>
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
 </p>
-- **Data Science & Visualization**
+- **Data Science & Visualization**<br>
 <p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/scipy.svg" alt="Icon description" width="40" height="40">
