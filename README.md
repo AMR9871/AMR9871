@@ -32,6 +32,7 @@
     <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Frontend:
@@ -45,11 +46,6 @@
 <p>
     <img src="./Icons/flask.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/FastAPI.svg" alt="Icon description" width="40" height="40">
-</p>
-
-### DevOps:
-<p>
-    <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Other Technologies :
