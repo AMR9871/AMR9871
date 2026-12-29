@@ -23,7 +23,6 @@
 <p>
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
 </p>
-<br>
 - Data Science & Visualization
 <p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
