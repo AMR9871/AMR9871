@@ -36,20 +36,19 @@
 ### MLOps:
 <p>
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/FastAPI.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/Streamlit.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/flask.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Frontend:
 <p>
     <img src="./Icons/HTML5.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/CSS3.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/Streamlit.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Backend:
 <p>
-
+    <img src="./Icons/flask.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/FastAPI.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### DevOps:
