@@ -42,6 +42,7 @@
     <img src="./Icons/HTML5.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/CSS3.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Streamlit.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/gradio.svg" alt="Icon description" width="40" height="40">
 </p>
 
 ### Backend:
