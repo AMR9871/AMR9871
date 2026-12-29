@@ -19,11 +19,12 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
-- **Traditional Machine Learning**<br>
+- **Traditional Machine Learning**
 <p>
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
 </p>
-- **Data Science & Visualization**<br>
+
+- **Data Science & Visualization**
 <p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/scipy.svg" alt="Icon description" width="40" height="40">
@@ -36,7 +37,8 @@
     <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
 </p>
-- MLOps:
+
+- **MLOps**
 <p>
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
 </p>
