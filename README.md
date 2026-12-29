@@ -19,7 +19,7 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
-- Traditional Machine Learning
+-**Traditional Machine Learning**
 <p>
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
 </p>
