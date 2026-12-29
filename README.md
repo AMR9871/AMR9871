@@ -19,39 +19,18 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
-- **Traditional Machine Learning**
-<p>
-    <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
-</p>
-
-- **Data Science & Visualization**
 <p>
     <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/scipy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Matplotlib.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/seaborn.svg" alt="Icon description" width="40" height="40"> 
+    <img src="./Icons/OpenCV.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
-</p>
-
-- **Deep Learning**
-<p>
     <img src="./Icons/TensorFlow.svg" alt="Icon description" width="40" height="40">  
-</p>
-
-- **Generative AI**
-<p>
     <img src="./Icons/hf-logo.svg" alt="Icon description" width="40" height="40"> 
     <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
-</p>
-
-- **Computer Vision**
-<p>
-    <img src="./Icons/OpenCV.svg" alt="Icon description" width="40" height="40">
-</p>
-
-- **MLOps**
-<p>
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
 </p>
 
