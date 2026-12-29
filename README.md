@@ -26,10 +26,12 @@
     <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Matplotlib.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/seaborn.svg" alt="Icon description" width="40" height="40"> 
+    <img src="./Icons/spacy.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/OpenCV.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/TensorFlow.svg" alt="Icon description" width="40" height="40"> 
     <img src="./Icons/hf-logo.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/agno.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
     <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
