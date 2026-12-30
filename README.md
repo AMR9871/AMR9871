@@ -58,27 +58,6 @@
     <img src="./Icons/Robot Operating System (ROS).svg" alt="Icon description" width="40" height="40">
 </p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Traditional ML & Vision</h4>
-      <p>
-        <img src="./Icons/scikit-learn.svg" width="38" alt="Scikit-Learn" />
-        <img src="./Icons/opencv.svg" width="38" alt="OpenCV" />
-        <img src="./Icons/pytorch.svg" width="38" alt="PyTorch" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🤖 GenAI, NLP & Agentic Systems</h4>
-      <p>
-        <img src="./Icons/huggingface.svg" width="38" alt="Hugging Face" />
-        <img src="./Icons/langchain.svg" width="38" alt="LangChain" />
-        <img src="./Icons/llamaindex.svg" width="38" alt="LlamaIndex" />
-      </p>
-    </td>
-  </tr>
-</table>
-
 # Connect With Me
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amr9871.00@gmail.com&su=Connecting%20via%20GitHub" target="_blank">
   <img src="./Icons/gmail.svg" alt="Gmail" width="40" height="40" />
