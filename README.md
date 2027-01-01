@@ -7,6 +7,11 @@
 - **Open-Source AI Builder** experienced in developing privacy-preserving, cost-efficient applications with local models and open-source frameworks, complemented by hands-on experimentation with commercial APIs.
 - **Cross-Domain Problem Solver** with practical experience building end-to-end solutions across diverse real-world industries and engineering competitions—well beyond pure software.
 
+### Currently Exploring
+* **Agentic AI Engineering:** Multi-agent orchestration, context/memory management, and local tool-calling workflows.
+* **AI Security & Guardrails:** Prompt injection defenses, runtime sandboxing, and least-privilege agent execution.
+* **AI & ML Radar:** Tracking emerging AI/ML paradigms and engineering disciplines in [ai-ml-radar](https://github.com).
+
 # Tech Stack:
 
 ### Programming Languages:
