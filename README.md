@@ -4,6 +4,7 @@
 # About Me :
 
 - **Artificial Intelligence and Machine Learning Graduate** focused on end-to-end machine learning and self-hosted AI systems.
+- **Production Startup Experience:** Worked for 1 year in a startup focused on **AI & Multimedia**, shipping a **production-level OCR + RAG system** alongside an **OCR extraction pipeline** that extracts multi-field text from videos and images into structured **CSV** and **TXT** files.
 - **Open-Source AI Builder** experienced in developing privacy-preserving, cost-efficient applications with local models and open-source frameworks, complemented by hands-on experimentation with commercial APIs.
 - **Cross-Domain Problem Solver** with practical experience building end-to-end solutions across diverse real-world industries and engineering competitions—well beyond pure software.
 
