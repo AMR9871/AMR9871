@@ -1,4 +1,4 @@
-<svg width="680" height="270" viewBox="0 0 680 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="680" height="270" viewBox="0 0 680 270" fill="none" xmlns="http://w3.org">
   <defs>
     <!-- Studio Depth Background -->
     <radialGradient id="studio-bg" cx="30%" cy="45%" r="75%">
@@ -43,6 +43,13 @@
       <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
     </radialGradient>
 
+    <!-- Name Text Gradient -->
+    <linearGradient id="name-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+
     <!-- LED Scanline Pattern for Eyes -->
     <pattern id="led-lines" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="2.4" fill="#ffffff"/>
@@ -68,11 +75,14 @@
     .ring-ccw { animation: spin-ccw 8s linear infinite; transform-origin: 244px 154px; }
     .stream-line { stroke-dasharray: 5 5; animation: flow 1s linear infinite; }
     .term-panel { fill: #0a1019; stroke: #1e3a5f; stroke-width: 1.5; opacity: 0.95; }
-    .code-dim { font: 11px monospace; fill: #64748b; }
-    .code-ai { font: 11.5px monospace; fill: #7dd3fc; }
-    .code-sec { font: 11.5px monospace; fill: #4ade80; }
-    .code-warn { font: 11.5px monospace; fill: #fb7185; }
-    .cursor { fill: #38bdf8; animation: blink-cursor 1s step-end infinite; }
+
+    .label-dim { font: 600 10.5px monospace; fill: #64748b; letter-spacing: 1.5px; }
+    .hero-name { font: 700 26px system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: url(#name-grad); }
+    .hero-role { font: 600 14.5px monospace; fill: #38bdf8; }
+    .pill-bg { fill: #0f1f36; stroke: #1e4976; stroke-width: 1; }
+    .pill-text { font: 600 11px monospace; fill: #7dd3fc; }
+    .status-text { font: 11px monospace; fill: #4ade80; }
+    .status-dot { fill: #4ade80; animation: pulse-dot 2s infinite; }
 
     @keyframes float-bot {
       0%, 100% { transform: translateY(0px); }
@@ -91,9 +101,9 @@
     @keyframes flow {
       to { stroke-dashoffset: -20; }
     }
-    @keyframes blink-cursor {
+    @keyframes pulse-dot {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
+      50% { opacity: 0.3; }
     }
   </style>
 
@@ -104,7 +114,7 @@
   <rect x="195" y="18" width="26" height="234" rx="4" class="bg-pillar"/>
   <rect x="236" y="18" width="32" height="234" rx="4" class="bg-pillar"/>
 
-  <!-- GLOSSY 3D BLUE ROBOT (Reference-Inspired) -->
+  <!-- GLOSSY 3D BLUE ROBOT -->
   <g class="robot-bob">
     <!-- Left Arm (Back) -->
     <path d="M72 178 Q54 205 62 238 L82 238 Q78 210 90 188 Z" fill="url(#blue-shell-body)" stroke="#071e47" stroke-width="1.5"/>
@@ -155,37 +165,44 @@
 
   <!-- INTERACTIVE HOLOGRAPHIC INTERFACE AT FINGERTIP -->
   <g>
-    <!-- Soft Cyan Radial Light -->
     <circle cx="244" cy="154" r="46" fill="url(#holo-glow)"/>
-    <!-- Outer Dashed HUD Ring -->
     <circle cx="244" cy="154" r="36" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 5 3 5" class="ring-cw" filter="url(#cyan-glow)"/>
-    <!-- Middle Segmented Arc -->
     <circle cx="244" cy="154" r="26" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="24 12" class="ring-ccw"/>
-    <!-- Inner Core Ring -->
     <circle cx="244" cy="154" r="14" stroke="#bae6fd" stroke-width="1.2" stroke-dasharray="4 3" class="ring-cw"/>
     <circle cx="244" cy="154" r="4" fill="#ffffff" filter="url(#cyan-glow)"/>
   </g>
 
-  <!-- Holographic Code Projection Beams to Terminal -->
+  
   <path d="M276 136 C292 110, 298 92, 312 92" stroke="#38bdf8" stroke-width="1.5" fill="none" class="stream-line" filter="url(#cyan-glow)"/>
   <path d="M280 154 L312 154" stroke="#4ade80" stroke-width="1.5" fill="none" class="stream-line" filter="url(#cyan-glow)"/>
   <path d="M274 174 C292 195, 298 206, 312 206" stroke="#7dd3fc" stroke-width="1.5" fill="none" class="stream-line"/>
 
-  <!-- AI & CYBERSECURITY TERMINAL WINDOW -->
+  <!-- HOLOGRAPHIC IDENTITY DISPLAY PANEL -->
   <rect x="312" y="24" width="346" height="222" rx="10" class="term-panel"/>
   <circle cx="330" cy="40" r="4.5" fill="#fb7185"/>
   <circle cx="345" cy="40" r="4.5" fill="#fbbf24"/>
   <circle cx="360" cy="40" r="4.5" fill="#4ade80"/>
-  <text x="455" y="44" class="code-dim">holo-core@ai-unit:~#</text>
+  <text x="530" y="44" class="label-dim">ID // VERIFIED</text>
   <line x1="312" y1="54" x2="658" y2="54" stroke="#1e3a5f" stroke-width="1.5"/>
 
-  <!-- Code Lines -->
-  <text x="328" y="78" class="code-ai">$ python3 deploy_vision_agent.py</text>
-  <text x="328" y="100" class="code-dim">  &gt; loading local neural weights [int8]...</text>
-  <text x="328" y="122" class="code-sec">[+] Enabling zero-trust packet inspection</text>
-  <text x="328" y="144" class="code-ai">def guard_model(x): return sandbox_eval(x)</text>
-  <text x="328" y="166" class="code-warn">[!] Blocking adversarial input vector</text>
-  <text x="328" y="188" class="code-sec">[OK] AUTONOMOUS AI + SEC ONLINE</text>
-  <text x="328" y="214" class="code-ai">$ _</text>
-  <rect x="342" y="203" width="7" height="13" class="cursor"/>
+  <!-- Name & Role -->
+  <text x="332" y="80" class="label-dim">&gt; OPERATOR</text>
+  <text x="332" y="110" class="hero-name">Amish M Rao</text>
+
+  <text x="332" y="138" class="label-dim">&gt; ROLE</text>
+  <text x="332" y="160" class="hero-role">AI and ML Engineer</text>
+
+  <!-- Domain Focus Badges -->
+  <rect x="332" y="176" width="76" height="22" rx="5" class="pill-bg"/>
+  <text x="347" y="191" class="pill-text">AI / ML</text>
+
+  <rect x="416" y="176" width="112" height="22" rx="5" class="pill-bg"/>
+  <text x="428" y="191" class="pill-text">Cybersecurity</text>
+
+  <rect x="536" y="176" width="84" height="22" rx="5" class="pill-bg"/>
+  <text x="550" y="191" class="pill-text">Robotics</text>
+
+  <!-- Bottom Live Status -->
+  <circle cx="337" cy="224" r="4" class="status-dot" filter="url(#cyan-glow)"/>
+  <text x="348" y="228" class="status-text">SYSTEM ONLINE // READY TO BUILD</text>
 </svg>
