@@ -22,6 +22,13 @@
 - **AI Security & Guardrails:** Prompt injection defenses, runtime sandboxing, and least-privilege agent execution.
 - **AI & ML Radar:** Tracking emerging AI/ML paradigms and engineering disciplines in [AI_ML_Radar](https://github.com/AMR9871/AI_ML_Radar).
 
+<p align="center">
+  <a href="https://github.com">
+    <img src="./assets/ai-radar.svg" alt="AI and ML Radar" width="680" />
+  </a>
+</p>
+
+
 <h2 align="center">⚡ Tech Stack</h2>
 
 <p align="center">
