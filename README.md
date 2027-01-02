@@ -25,6 +25,7 @@
 
 ### Artificial Intelligence & Machine Learning:
 
+
 **Data Science & Traditional ML**
 <p>
     <img src="./Icons/NumPy.svg" alt="NumPy" title="NumPy" width="40" height="40">
