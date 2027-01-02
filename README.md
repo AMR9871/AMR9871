@@ -20,7 +20,6 @@
 
 - **Agentic AI Engineering:** Multi-agent orchestration, context/memory management, and local tool-calling workflows.
 - **AI Security & Guardrails:** Prompt injection defenses, runtime sandboxing, and least-privilege agent execution.
-- **AI & ML Radar:** Tracking emerging AI/ML paradigms and engineering disciplines in [AI_ML_Radar](https://github.com/AMR9871/AI_ML_Radar).
 
 <p align="center">
   <a href="https://github.com">
