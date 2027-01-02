@@ -1,50 +1,57 @@
-<svg width="650" height="260" viewBox="0 0 650 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="680" height="270" viewBox="0 0 680 270" fill="none" xmlns="http://w3.org">
   <defs>
-    <!-- Metallic Armor Gradients -->
-    <linearGradient id="card-bg" x1="0" y1="0" x2="650" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#131922"/>
+    <!-- Studio Depth Background -->
+    <radialGradient id="studio-bg" cx="30%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#132238"/>
+      <stop offset="55%" stop-color="#0b121e"/>
+      <stop offset="100%" stop-color="#070b12"/>
+    </radialGradient>
+
+    <!-- Glossy 3D Cobalt Blue Shell -->
+    <radialGradient id="blue-shell-head" cx="35%" cy="25%" r="70%">
+      <stop offset="0%" stop-color="#58b4ff"/>
+      <stop offset="35%" stop-color="#1e6fd9"/>
+      <stop offset="80%" stop-color="#0e3b82"/>
+      <stop offset="100%" stop-color="#071e47"/>
+    </radialGradient>
+
+    <linearGradient id="blue-shell-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b9eff"/>
+      <stop offset="50%" stop-color="#165ab8"/>
+      <stop offset="100%" stop-color="#082454"/>
     </linearGradient>
 
-    <linearGradient id="titanium-light" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#485465"/>
-      <stop offset="50%" stop-color="#28303d"/>
-      <stop offset="100%" stop-color="#161b22"/>
-    </linearGradient>
-
-    <linearGradient id="titanium-dark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1f2630"/>
-      <stop offset="100%" stop-color="#0d1117"/>
-    </linearGradient>
-
-    <linearGradient id="chrome-trim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6e7681"/>
-      <stop offset="50%" stop-color="#c9d1d9"/>
-      <stop offset="100%" stop-color="#484f58"/>
-    </linearGradient>
-
-    <linearGradient id="visor-glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#041218"/>
-      <stop offset="50%" stop-color="#0a2536"/>
-      <stop offset="100%" stop-color="#030c12"/>
-    </linearGradient>
-
-    <radialGradient id="optic-glow" cx="50%" cy="50%" r="50%">
+    <!-- Glossy White Joint Trim -->
+    <linearGradient id="white-trim" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="35%" stop-color="#58a6ff"/>
-      <stop offset="70%" stop-color="#1f6feb" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#cfd9e6"/>
+      <stop offset="100%" stop-color="#8b9bb0"/>
+    </linearGradient>
+
+    <!-- Deep Piano-Black Curved Visor -->
+    <radialGradient id="black-visor" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1c222b"/>
+      <stop offset="55%" stop-color="#080a0f"/>
+      <stop offset="100%" stop-color="#020305"/>
     </radialGradient>
 
-    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7ee787"/>
-      <stop offset="45%" stop-color="#2ea043"/>
-      <stop offset="100%" stop-color="#2ea043" stop-opacity="0"/>
+    <!-- Hologram Radial Glow -->
+    <radialGradient id="holo-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a5f3fc" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#0284c7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Soft Glow Filter -->
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <!-- LED Scanline Pattern for Eyes -->
+    <pattern id="led-lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2.4" fill="#ffffff"/>
+      <rect y="2.4" width="4" height="1.6" fill="#93c5fd" opacity="0.45"/>
+    </pattern>
+
+    <!-- Glow Filter -->
+    <filter id="cyan-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -53,139 +60,132 @@
   </defs>
 
   <style>
-    .bg-card { fill: url(#card-bg); stroke: #30363d; stroke-width: 2; }
-    .grid-line { stroke: #1f2937; stroke-width: 0.75; }
-    .robot-float { animation: hover 4s ease-in-out infinite; }
-    .optic-pulse { animation: pulse-eye 3s ease-in-out infinite; }
-    .scanline { animation: scan 2.8s linear infinite; }
-    .core-beat { animation: heartbeat 2s ease-in-out infinite; }
-    .data-stream { stroke-dasharray: 5 5; animation: stream 1s linear infinite; }
-    .data-stream-fast { stroke-dasharray: 3 6; animation: stream 0.65s linear infinite; }
-    
-    .term-bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
-    .code-dim { font: 11px monospace; fill: #6e7681; }
-    .code-ai { font: 11.5px monospace; fill: #79c0ff; }
-    .code-sec { font: 11.5px monospace; fill: #3fb950; }
-    .code-warn { font: 11.5px monospace; fill: #f78166; }
-    .cursor { fill: #58a6ff; animation: blink 1s step-end infinite; }
+    .card-frame { fill: url(#studio-bg); stroke: #263549; stroke-width: 2; }
+    .bg-pillar { fill: #0d1726; opacity: 0.65; }
+    .robot-bob { animation: float-bot 4s ease-in-out infinite; }
+    .eye-blink { animation: blink-eyes 4.5s infinite; transform-origin: 126px 96px; }
+    .ring-cw { animation: spin-cw 12s linear infinite; transform-origin: 244px 154px; }
+    .ring-ccw { animation: spin-ccw 8s linear infinite; transform-origin: 244px 154px; }
+    .stream-line { stroke-dasharray: 5 5; animation: flow 1s linear infinite; }
+    .term-panel { fill: #0a1019; stroke: #1e3a5f; stroke-width: 1.5; opacity: 0.95; }
+    .code-dim { font: 11px monospace; fill: #64748b; }
+    .code-ai { font: 11.5px monospace; fill: #7dd3fc; }
+    .code-sec { font: 11.5px monospace; fill: #4ade80; }
+    .code-warn { font: 11.5px monospace; fill: #fb7185; }
+    .cursor { fill: #38bdf8; animation: blink-cursor 1s step-end infinite; }
 
-    @keyframes hover {
+    @keyframes float-bot {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-4px); }
     }
-    @keyframes pulse-eye {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.65; }
+    @keyframes blink-eyes {
+      0%, 93%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.08); }
     }
-    @keyframes scan {
-      0% { transform: translateY(0px); opacity: 0.1; }
-      50% { opacity: 0.85; }
-      100% { transform: translateY(24px); opacity: 0.1; }
+    @keyframes spin-cw {
+      to { transform: rotate(360deg); }
     }
-    @keyframes heartbeat {
-      0%, 100% { opacity: 0.75; }
-      50% { opacity: 1; }
+    @keyframes spin-ccw {
+      to { transform: rotate(-360deg); }
     }
-    @keyframes stream {
+    @keyframes flow {
       to { stroke-dashoffset: -20; }
     }
-    @keyframes blink {
+    @keyframes blink-cursor {
       0%, 100% { opacity: 1; }
       50% { opacity: 0; }
     }
   </style>
 
-  <!-- Main Card Frame & Subtle Tech Grid -->
-  <rect x="2" y="2" width="646" height="256" rx="14" class="bg-card"/>
-  <path d="M2 50 H648 M2 100 H648 M2 150 H648 M2 200 H648 M70 2 V258 M140 2 V258 M210 2 V258" class="grid-line"/>
+  <!-- Background Card & Blurred Server Pillars -->
+  <rect x="2" y="2" width="676" height="266" rx="14" class="card-frame"/>
+  <rect x="22" y="18" width="28" height="234" rx="4" class="bg-pillar"/>
+  <rect x="64" y="18" width="22" height="234" rx="4" class="bg-pillar"/>
+  <rect x="195" y="18" width="26" height="234" rx="4" class="bg-pillar"/>
+  <rect x="236" y="18" width="32" height="234" rx="4" class="bg-pillar"/>
 
-  <!-- REALISTIC HUMANOID ROBOT -->
-  <g class="robot-float">
-    <!-- Neck Hydraulics & Cables -->
-    <rect x="112" y="138" width="26" height="28" fill="url(#titanium-dark)" stroke="#484f58" stroke-width="1"/>
-    <line x1="118" y1="138" x2="118" y2="166" stroke="url(#chrome-trim)" stroke-width="3"/>
-    <line x1="132" y1="138" x2="132" y2="166" stroke="url(#chrome-trim)" stroke-width="3"/>
-    <path d="M108 145 Q98 158 104 170" stroke="#f78166" stroke-width="2" fill="none"/>
-    <path d="M142 145 Q152 158 146 170" stroke="#58a6ff" stroke-width="2" fill="none"/>
+  <!-- GLOSSY 3D BLUE ROBOT (Reference-Inspired) -->
+  <g class="robot-bob">
+    <!-- Left Arm (Back) -->
+    <path d="M72 178 Q54 205 62 238 L82 238 Q78 210 90 188 Z" fill="url(#blue-shell-body)" stroke="#071e47" stroke-width="1.5"/>
+    <circle cx="75" cy="182" r="11" fill="url(#white-trim)"/>
 
-    <!-- Armored Shoulders & Chest Plate -->
-    <path d="M52 248 L62 182 Q75 166 105 164 L145 164 Q175 166 188 182 L198 248 Z" fill="url(#titanium-light)" stroke="#484f58" stroke-width="1.5"/>
-    <!-- Shoulder Pauldrons -->
-    <path d="M44 215 Q48 175 74 172 L68 215 Z" fill="url(#titanium-dark)" stroke="#6e7681" stroke-width="1.2"/>
-    <path d="M206 215 Q202 175 176 172 L182 215 Z" fill="url(#titanium-dark)" stroke="#6e7681" stroke-width="1.2"/>
-    <!-- Chest Armor Panels -->
-    <path d="M84 172 L166 172 L156 232 L94 232 Z" fill="url(#titanium-dark)" stroke="#30363d" stroke-width="1.5"/>
-    <!-- Glowing AI Core Reactor -->
-    <circle cx="125" cy="198" r="18" fill="url(#core-glow)" class="core-beat"/>
-    <circle cx="125" cy="198" r="10" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
-    <circle cx="125" cy="198" r="5" fill="#7ee787" filter="url(#glow)" class="core-beat"/>
+    <!-- Rounded Torso -->
+    <path d="M84 166 Q126 160 168 166 L176 248 L76 248 Z" fill="url(#blue-shell-body)" stroke="#0a2b61" stroke-width="1.5"/>
+    <!-- White Collar Ring -->
+    <ellipse cx="126" cy="164" rx="34" ry="8" fill="url(#white-trim)"/>
+    <!-- Chest Panel Seams & Specular Highlight -->
+    <path d="M98 182 Q126 188 154 182 L150 226 Q126 232 102 226 Z" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.45"/>
+    <ellipse cx="106" cy="196" rx="8" ry="18" fill="#ffffff" opacity="0.12" transform="rotate(-12 106 196)"/>
+    <!-- Chest Status Indicator -->
+    <circle cx="144" cy="192" r="3" fill="#38bdf8" filter="url(#cyan-glow)"/>
 
-    <!-- Ear Sensors / Comms Units -->
-    <rect x="66" y="74" width="10" height="36" rx="3" fill="url(#titanium-dark)" stroke="#6e7681" stroke-width="1.2"/>
-    <rect x="63" y="84" width="3" height="16" rx="1" fill="#58a6ff" filter="url(#glow)"/>
-    <rect x="174" y="74" width="10" height="36" rx="3" fill="url(#titanium-dark)" stroke="#6e7681" stroke-width="1.2"/>
-    <rect x="184" y="84" width="3" height="16" rx="1" fill="#3fb950" filter="url(#glow)"/>
-    <!-- Tactical Antenna -->
-    <line x1="179" y1="74" x2="179" y2="38" stroke="url(#chrome-trim)" stroke-width="2.5"/>
-    <circle cx="179" cy="36" r="3.5" fill="#f78166" filter="url(#glow)"/>
+    <!-- Right Ear Pod -->
+    <ellipse cx="64" cy="98" rx="9" ry="18" fill="url(#white-trim)" stroke="#64748b" stroke-width="1"/>
+    <ellipse cx="62" cy="98" rx="4" ry="11" fill="#1e6fd9"/>
 
-    <!-- Sculpted Cranium / Helmet -->
-    <path d="M76 68 Q76 34 125 34 Q174 34 174 68 L170 116 L152 142 L98 142 L80 116 Z" fill="url(#titanium-light)" stroke="#6e7681" stroke-width="1.5"/>
-    <!-- Forehead Seam & Brow Ridge -->
-    <path d="M102 36 L108 58 H142 L148 36" fill="none" stroke="#161b22" stroke-width="1.5"/>
-    <path d="M80 70 L96 76 H154 L170 70" fill="none" stroke="#8b949e" stroke-width="1.5"/>
+    <!-- Spherical Glossy Blue Helmet -->
+    <rect x="66" y="34" width="120" height="122" rx="54" fill="url(#blue-shell-head)" stroke="#1d4ed8" stroke-width="1.5"/>
+    <!-- Top Specular Gloss Reflection -->
+    <ellipse cx="114" cy="48" rx="34" ry="11" fill="#ffffff" opacity="0.22" transform="rotate(-8 114 48)"/>
 
-    <!-- Recessed Glass Visor -->
-    <path d="M84 76 L166 76 L160 106 L142 110 L108 110 L90 106 Z" fill="url(#visor-glass)" stroke="#58a6ff" stroke-width="1.5"/>
-    <!-- Visor Glass Reflection -->
-    <polygon points="88,78 115,78 102,106 92,104" fill="#ffffff" opacity="0.06"/>
+    <!-- Left Ear Pod (Foreground) -->
+    <ellipse cx="186" cy="98" rx="10" ry="19" fill="url(#white-trim)" stroke="#64748b" stroke-width="1"/>
+    <ellipse cx="188" cy="98" rx="5" ry="12" fill="#2563eb"/>
+    <circle cx="188" cy="98" r="2.5" fill="#7dd3fc" filter="url(#cyan-glow)"/>
 
-    <!-- Multi-Ring Optical Sensor Eyes -->
-    <g class="optic-pulse">
-      <!-- Left Optic -->
-      <circle cx="106" cy="92" r="11" fill="url(#optic-glow)"/>
-      <circle cx="106" cy="92" r="6.5" fill="#090d16" stroke="#58a6ff" stroke-width="1.5"/>
-      <circle cx="106" cy="92" r="3" fill="#a5d6ff" filter="url(#glow)"/>
-      <!-- Right Optic -->
-      <circle cx="144" cy="92" r="11" fill="url(#optic-glow)"/>
-      <circle cx="144" cy="92" r="6.5" fill="#090d16" stroke="#58a6ff" stroke-width="1.5"/>
-      <circle cx="144" cy="92" r="3" fill="#a5d6ff" filter="url(#glow)"/>
+    <!-- Curved Piano-Black Face Visor -->
+    <rect x="78" y="54" width="98" height="84" rx="36" fill="url(#black-visor)" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.6"/>
+    <!-- Visor Glass Sheen -->
+    <path d="M92 60 Q126 56 156 64 Q122 66 90 78 Z" fill="#ffffff" opacity="0.14"/>
+
+    <!-- Tall Rounded White LED Matrix Eyes -->
+    <g class="eye-blink" filter="url(#cyan-glow)">
+      <rect x="103" y="75" width="16" height="38" rx="8" fill="url(#led-lines)"/>
+      <rect x="135" y="75" width="16" height="38" rx="8" fill="url(#led-lines)"/>
     </g>
 
-    <!-- Biometric Visor Scanline -->
-    <line x1="88" y1="80" x2="162" y2="80" stroke="#3fb950" stroke-width="1.2" opacity="0.7" class="scanline"/>
-
-    <!-- Articulated Jaw & Respirator Vents -->
-    <path d="M94 114 L156 114 L148 139 L102 139 Z" fill="url(#titanium-dark)" stroke="#484f58" stroke-width="1.2"/>
-    <line x1="112" y1="122" x2="138" y2="122" stroke="#6e7681" stroke-width="1.5"/>
-    <line x1="115" y1="128" x2="135" y2="128" stroke="#6e7681" stroke-width="1.5"/>
-    <line x1="118" y1="134" x2="132" y2="134" stroke="#6e7681" stroke-width="1.5"/>
+    <!-- Articulated Right Arm Reaching Toward Hologram -->
+    <circle cx="172" cy="178" r="13" fill="url(#white-trim)"/>
+    <path d="M172 172 Q202 178 228 156 L236 168 Q206 196 168 188 Z" fill="url(#blue-shell-body)" stroke="#0a2b61" stroke-width="1.2"/>
+    <!-- White Wrist Cuff & Robotic Hand -->
+    <circle cx="232" cy="161" r="8" fill="url(#white-trim)"/>
+    <ellipse cx="241" cy="156" rx="7" ry="5" fill="url(#white-trim)" transform="rotate(-25 241 156)"/>
   </g>
 
-  <!-- Neural Programming Beams (Terminal to Robot Head & Core) -->
-  <path d="M275 82 C230 82, 215 90, 186 90" stroke="#58a6ff" stroke-width="1.5" fill="none" class="data-stream" filter="url(#glow)"/>
-  <path d="M275 125 C235 125, 215 115, 175 115" stroke="#3fb950" stroke-width="1.5" fill="none" class="data-stream-fast" filter="url(#glow)"/>
-  <path d="M275 170 C225 170, 200 198, 145 198" stroke="#79c0ff" stroke-width="1.5" fill="none" class="data-stream"/>
-  <!-- Data Nodes -->
-  <circle cx="230" cy="85" r="2.5" fill="#58a6ff" filter="url(#glow)"/>
-  <circle cx="222" cy="121" r="2.5" fill="#3fb950" filter="url(#glow)"/>
-  <circle cx="212" cy="182" r="2.5" fill="#79c0ff" filter="url(#glow)"/>
+  <!-- INTERACTIVE HOLOGRAPHIC INTERFACE AT FINGERTIP -->
+  <g>
+    <!-- Soft Cyan Radial Light -->
+    <circle cx="244" cy="154" r="46" fill="url(#holo-glow)"/>
+    <!-- Outer Dashed HUD Ring -->
+    <circle cx="244" cy="154" r="36" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 5 3 5" class="ring-cw" filter="url(#cyan-glow)"/>
+    <!-- Middle Segmented Arc -->
+    <circle cx="244" cy="154" r="26" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="24 12" class="ring-ccw"/>
+    <!-- Inner Core Ring -->
+    <circle cx="244" cy="154" r="14" stroke="#bae6fd" stroke-width="1.2" stroke-dasharray="4 3" class="ring-cw"/>
+    <circle cx="244" cy="154" r="4" fill="#ffffff" filter="url(#cyan-glow)"/>
+  </g>
 
-  <!-- Terminal Window (Right) -->
-  <rect x="275" y="24" width="352" height="212" rx="8" class="term-bg"/>
-  <circle cx="292" cy="39" r="4.5" fill="#ff5f56"/>
-  <circle cx="307" cy="39" r="4.5" fill="#ffbd2e"/>
-  <circle cx="322" cy="39" r="4.5" fill="#27c93f"/>
-  <text x="415" y="43" class="code-dim">root@neural-unit:~#</text>
-  <line x1="275" y1="52" x2="627" y2="52" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Holographic Code Projection Beams to Terminal -->
+  <path d="M276 136 C292 110, 298 92, 312 92" stroke="#38bdf8" stroke-width="1.5" fill="none" class="stream-line" filter="url(#cyan-glow)"/>
+  <path d="M280 154 L312 154" stroke="#4ade80" stroke-width="1.5" fill="none" class="stream-line" filter="url(#cyan-glow)"/>
+  <path d="M274 174 C292 195, 298 206, 312 206" stroke="#7dd3fc" stroke-width="1.5" fill="none" class="stream-line"/>
 
-  <!-- AI & Cybersecurity Programming Stream -->
-  <text x="290" y="74" class="code-ai">$ python3 train_cortex.py --quantize int8</text>
-  <text x="290" y="96" class="code-dim">  &gt; weights: local-llm-7b | latency: 11.4ms</text>
-  <text x="290" y="118" class="code-sec">[+] Injecting zero-trust sandbox policies...</text>
-  <text x="290" y="140" class="code-ai">def audit_packet(frame): return verify_sig(frame)</text>
-  <text x="290" y="162" class="code-warn">[!] Mitigating adversarial prompt injection...</text>
-  <text x="290" y="184" class="code-sec">[OK] NEURAL + CYBERSEC CORE ONLINE</text>
-  <text x="290" y="208" class="code-ai">$ _</text>
-  <rect x="304" y="197" width="7" height="13" class="cursor"/>
+  <!-- AI & CYBERSECURITY TERMINAL WINDOW -->
+  <rect x="312" y="24" width="346" height="222" rx="10" class="term-panel"/>
+  <circle cx="330" cy="40" r="4.5" fill="#fb7185"/>
+  <circle cx="345" cy="40" r="4.5" fill="#fbbf24"/>
+  <circle cx="360" cy="40" r="4.5" fill="#4ade80"/>
+  <text x="455" y="44" class="code-dim">holo-core@ai-unit:~#</text>
+  <line x1="312" y1="54" x2="658" y2="54" stroke="#1e3a5f" stroke-width="1.5"/>
+
+  <!-- Code Lines -->
+  <text x="328" y="78" class="code-ai">$ python3 deploy_vision_agent.py</text>
+  <text x="328" y="100" class="code-dim">  &gt; loading local neural weights [int8]...</text>
+  <text x="328" y="122" class="code-sec">[+] Enabling zero-trust packet inspection</text>
+  <text x="328" y="144" class="code-ai">def guard_model(x): return sandbox_eval(x)</text>
+  <text x="328" y="166" class="code-warn">[!] Blocking adversarial input vector</text>
+  <text x="328" y="188" class="code-sec">[OK] AUTONOMOUS AI + SEC ONLINE</text>
+  <text x="328" y="214" class="code-ai">$ _</text>
+  <rect x="342" y="203" width="7" height="13" class="cursor"/>
 </svg>
