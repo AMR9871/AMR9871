@@ -1,0 +1,75 @@
+<svg width="600" height="220" viewBox="0 0 600 220" fill="none" xmlns="http://w3.org">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 2; rx: 12; }
+    .robot-head { fill: #161b22; stroke: #58a6ff; stroke-width: 2.5; }
+    .visor { fill: #090d16; stroke: #3fb950; stroke-width: 2; }
+    .eye { fill: #3fb950; animation: blink 4s infinite; }
+    .antenna-tip { fill: #f78166; animation: pulse 1.5s infinite alternate; }
+    .beam { stroke: #3fb950; stroke-width: 1.5; stroke-dasharray: 6 4; animation: flow 1s linear infinite; opacity: 0.7; }
+    .term-bg { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .code-ai { font: 12px monospace; fill: #79c0ff; }
+    .code-sec { font: 12px monospace; fill: #3fb950; }
+    .code-warn { font: 12px monospace; fill: #f78166; }
+    .cursor { fill: #c9d1d9; animation: blink 1s step-end infinite; }
+
+    @keyframes pulse {
+      0% { opacity: 0.3; r: 4; }
+      100% { opacity: 1; r: 7; }
+    }
+    @keyframes blink {
+      0%, 92%, 100% { opacity: 1; }
+      95% { opacity: 0.1; }
+    }
+    @keyframes flow {
+      to { stroke-dashoffset: -20; }
+    }
+  </style>
+
+  <!-- Background Card -->
+  <rect x="2" y="2" width="596" height="216" rx="12" class="bg"/>
+
+  <!-- Robot Illustration (Left) -->
+  <line x1="115" y1="35" x2="115" y2="55" stroke="#58a6ff" stroke-width="3"/>
+  <circle cx="115" cy="30" r="5" class="antenna-tip"/>
+  
+  <!-- Ears -->
+  <rect x="48" y="85" width="10" height="35" rx="4" fill="#58a6ff"/>
+  <rect x="172" y="85" width="10" height="35" rx="4" fill="#58a6ff"/>
+
+  <!-- Head & Visor -->
+  <rect x="60" y="55" width="110" height="95" rx="18" class="robot-head"/>
+  <rect x="74" y="75" width="82" height="36" rx="8" class="visor"/>
+  
+  <!-- Glowing Eyes -->
+  <circle cx="96" cy="93" r="7" class="eye"/>
+  <circle cx="134" cy="93" r="7" class="eye"/>
+
+  <!-- Mouth Grill -->
+  <rect x="90" y="125" width="50" height="10" rx="4" fill="#21262d" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="102" y1="125" x2="102" y2="135" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="115" y1="125" x2="115" y2="135" stroke="#58a6ff" stroke-width="1.5"/>
+  <line x1="128" y1="125" x2="128" y2="135" stroke="#58a6ff" stroke-width="1.5"/>
+
+  <!-- Shoulders -->
+  <path d="M55 185 C55 162, 175 162, 175 185 Z" class="robot-head"/>
+
+  <!-- Data Beams transferring code to robot -->
+  <line x1="230" y1="75" x2="175" y2="90" class="beam"/>
+  <line x1="230" y1="110" x2="175" y2="100" class="beam"/>
+  <line x1="230" y1="145" x2="175" y2="115" class="beam"/>
+
+  <!-- Terminal Window (Right) -->
+  <rect x="235" y="25" width="340" height="170" rx="8" class="term-bg"/>
+  <circle cx="252" cy="40" r="4.5" fill="#ff5f56"/>
+  <circle cx="267" cy="40" r="4.5" fill="#ffbd2e"/>
+  <circle cx="282" cy="40" r="4.5" fill="#27c93f"/>
+  <line x1="235" y1="53" x2="575" y2="53" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- AI & Cybersecurity Code Stream -->
+  <text x="250" y="75" class="code-ai">$ init_neural_core(weights="llm-sec-v2")</text>
+  <text x="250" y="97" class="code-sec">[+] Loading adversarial defense tensors...</text>
+  <text x="250" y="119" class="code-ai">def verify_payload(pkt): return zero_trust(pkt)</text>
+  <text x="250" y="141" class="code-warn">[!] Patching CVE-2026-8412 in firmware...</text>
+  <text x="250" y="163" class="code-sec">[✓] SYSTEM ARMED: AI + CYBERSEC READY</text>
+  <rect x="522" y="152" width="8" height="14" class="cursor"/>
+</svg>
