@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <img src="https://githubusercontent.com<AMR9871>/<AMR9871>/main/assets/robot-animation.svg" alt="Robot programmed with AI and Cybersecurity code" width="600" />
+  <img src="./assets/robot-animation.svg" alt="Robot programmed with AI and Cybersecurity code" width="600" />
 </p>
 
 # Connect With Me
