@@ -24,23 +24,38 @@
 </p>
 
 ### Artificial Intelligence & Machine Learning:
+
+**Data Science & Traditional ML**
 <p>
-    <img src="./Icons/NumPy.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/scipy.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/Pandas.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/scikit-learn.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/Matplotlib.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/seaborn.svg" alt="Icon description" width="40" height="40"> 
-    <img src="./Icons/spacy.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/OpenCV.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/TensorFlow.svg" alt="Icon description" width="40" height="40"> 
-    <img src="./Icons/hf-logo.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/langchain.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/agno.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/ollama.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/mlflow.svg" alt="Icon description" width="40" height="40">
-    <img src="./Icons/Docker.svg" alt="Icon description" width="40" height="40">
+    <img src="./Icons/NumPy.svg" alt="NumPy" title="NumPy" width="40" height="40">
+    <img src="./Icons/scipy.svg" alt="SciPy" title="SciPy" width="40" height="40">
+    <img src="./Icons/Pandas.svg" alt="Pandas" title="Pandas" width="40" height="40">
+    <img src="./Icons/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40">
+    <img src="./Icons/Matplotlib.svg" alt="Matplotlib" title="Matplotlib" width="40" height="40">
+    <img src="./Icons/seaborn.svg" alt="Seaborn" title="Seaborn" width="40" height="40">
 </p>
+
+**Deep Learning, NLP & Computer Vision**
+<p>
+    <img src="./Icons/TensorFlow.svg" alt="TensorFlow" title="TensorFlow" width="40" height="40">
+    <img src="./Icons/spacy.svg" alt="spaCy" title="spaCy" width="40" height="40">
+    <img src="./Icons/OpenCV.svg" alt="OpenCV" title="OpenCV" width="40" height="40">
+</p>
+
+**GenAI & Agentic AI**
+<p>
+    <img src="./Icons/hf-logo.svg" alt="Hugging Face" title="Hugging Face" width="40" height="40">
+    <img src="./Icons/langchain.svg" alt="LangChain" title="LangChain" width="40" height="40">
+    <img src="./Icons/agno.svg" alt="Agno" title="Agno" width="40" height="40">
+    <img src="./Icons/ollama.svg" alt="Ollama" title="Ollama" width="40" height="40">
+</p>
+
+**MLOps & Deployment**
+<p>
+    <img src="./Icons/mlflow.svg" alt="MLflow" title="MLflow" width="40" height="40">
+    <img src="./Icons/Docker.svg" alt="Docker" title="Docker" width="40" height="40">
+</p>
+
 
 ### Frontend:
 <p>
