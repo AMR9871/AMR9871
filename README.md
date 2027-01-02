@@ -79,6 +79,10 @@
     <img src="./Icons/Robot Operating System (ROS).svg" alt="Icon description" width="40" height="40">
 </p>
 
+<p align="center">
+  <img src="./assets/robot-animation.svg" alt="Robot programmed with AI and Cybersecurity code" width="600" />
+</p>
+
 # Connect With Me
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=amr9871.00@gmail.com&su=Connecting%20via%20GitHub" target="_blank">
   <img src="./Icons/gmail.svg" alt="Gmail" width="40" height="40" />
