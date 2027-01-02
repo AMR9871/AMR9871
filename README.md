@@ -102,9 +102,3 @@
   <img src="./Icons/gmail.svg" alt="Gmail" width="40" height="40" />
   </a>
 </p>
-    
-# Connect With Me
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=amr9871.00@gmail.com&su=Connecting%20via%20GitHub" target="_blank">
-  <img src="./Icons/gmail.svg" alt="Gmail" width="40" height="40" />
-</a>
-
