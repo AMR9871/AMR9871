@@ -2,9 +2,6 @@
   <img src="./assets/robot-animation.svg" alt="Realistic robot programmed with AI and Cybersecurity code" width="650" />
 </p>
 
-<h1 align="center">Amish M Rao</h1>
-<h3 align="center">AI & ML Engineer | Cybersecurity & Robotics Enthusiast </h3>
-
 <p align="center">
   <img src="./assets/header-about-me.svg" alt="About Me" width="680" />
 </p>
