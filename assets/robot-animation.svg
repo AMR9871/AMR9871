@@ -1,4 +1,4 @@
-<svg width="600" height="220" viewBox="0 0 600 220" fill="none" xmlns="http://w3.org">
+<svg width="600" height="220" viewBox="0 0 600 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .bg { fill: #0d1117; stroke: #30363d; stroke-width: 2; }
     .robot-head { fill: #161b22; stroke: #58a6ff; stroke-width: 2.5; }
@@ -70,7 +70,7 @@
   <text x="250" y="97" class="code-sec">[+] Loading adversarial defense tensors...</text>
   <text x="250" y="119" class="code-ai">def verify_payload(pkt): return zero_trust(pkt)</text>
   <text x="250" y="141" class="code-warn">[!] Patching CVE-2026-8412 in firmware...</text>
-  <text x="250" y="163" class="code-sec">[✓] SYSTEM ARMED: AI + CYBERSEC READY</text>
+  <text x="250" y="163" class="code-sec">[OK] SYSTEM ARMED: AI + CYBERSEC READY</text>
   <rect x="522" y="152" width="8" height="14" class="cursor"/>
 </svg>
 
