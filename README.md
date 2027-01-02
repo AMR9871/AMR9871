@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/robot-animation.svg" alt="Robot programmed with AI and Cybersecurity code" width="600" />
+  <img src="./assets/robot-animation.svg" alt="Realistic robot programmed with AI and Cybersecurity code" width="650" />
 </p>
 
 # Connect With Me
