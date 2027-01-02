@@ -1,6 +1,6 @@
 <svg width="600" height="220" viewBox="0 0 600 220" fill="none" xmlns="http://w3.org">
   <style>
-    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 2; rx: 12; }
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 2; }
     .robot-head { fill: #161b22; stroke: #58a6ff; stroke-width: 2.5; }
     .visor { fill: #090d16; stroke: #3fb950; stroke-width: 2; }
     .eye { fill: #3fb950; animation: blink 4s infinite; }
@@ -13,8 +13,8 @@
     .cursor { fill: #c9d1d9; animation: blink 1s step-end infinite; }
 
     @keyframes pulse {
-      0% { opacity: 0.3; r: 4; }
-      100% { opacity: 1; r: 7; }
+      0% { opacity: 0.3; }
+      100% { opacity: 1; }
     }
     @keyframes blink {
       0%, 92%, 100% { opacity: 1; }
@@ -30,7 +30,7 @@
 
   <!-- Robot Illustration (Left) -->
   <line x1="115" y1="35" x2="115" y2="55" stroke="#58a6ff" stroke-width="3"/>
-  <circle cx="115" cy="30" r="5" class="antenna-tip"/>
+  <circle cx="115" cy="30" r="6" class="antenna-tip"/>
   
   <!-- Ears -->
   <rect x="48" y="85" width="10" height="35" rx="4" fill="#58a6ff"/>
@@ -73,3 +73,4 @@
   <text x="250" y="163" class="code-sec">[✓] SYSTEM ARMED: AI + CYBERSEC READY</text>
   <rect x="522" y="152" width="8" height="14" class="cursor"/>
 </svg>
+
